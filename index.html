@@ -3,94 +3,179 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Bienvenue dans le saloon de Dévy">
- <meta http-equiv="refresh" content="10">
-  <title data-i18n="page_title">Portfolio Dévy</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="assets/icon/favicon-dr.png" type="image/x-icon">
- <!- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta name="description" content="Portfolio de Dévy — Développement logiciel, systèmes et automatisation." />
+  <title data-i18n="page_title">Dévy | Portfolio</title>
 
+  <link rel="icon" href="assets/icon/favicon-dr.png" type="image/png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles/styles.css" />
 </head>
-
 <body>
-<!--<button id="burger" aria-label="Menu">&#9776;</button>-->
-  <canvas id="background"></canvas>
-  <!--<canvas id="smoke-bg"></canvas>-->
+  <canvas id="background" aria-hidden="true"></canvas>
 
-    <nav class= "navbar">
-      <ul class="navbar-menu">
-    <li><a class ="active" href="#about" alt="about"><i class ="fa fa-home" style='font-size:40px;'></i></a></li>
-      <li><a href="#projects" alt="projet"><i class='fa fa-briefcase' style='font-size:36px;'></i></a></li>
-      <li><a href="#contact" alt="contact"><i class="fa fa-envelope" style='font-size:36px;'></i></a></li>
-      </ul>
-</nav>
- <header>    
-      <audio id="jazz-bg" src="assets/audio/salon-jazz-swing.mp3" loop></audio>
-      <button id="playPauseBtn"> ▶</button>
-      
-      <div class="nav-controls">
-        <button id="theme-toggle" aria-label="Changer le thème">🌙</button>
-        <button id="lang-toggle" aria-label="Changer la langue">🌐 EN/FR</button>
+  <nav class="navbar" aria-label="Navigation principale">
+    <a href="#" class="logo">Devy<span>Verse</span></a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about" data-i18n="nav_about"><i class="fa-solid fa-user"></i> À propos</a></li>
+      <li><a href="#projects" data-i18n="nav_projects"><i class="fa-solid fa-code"></i> Projets</a></li>
+      <li><a href="#contact" data-i18n="nav_contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+    </ul>
+
+    <div class="nav-controls">
+      <button id="playPauseBtn" type="button" aria-label="Lire ou mettre en pause la musique d'ambiance" title="Ambiance sonore">
+        <i class="fa-solid fa-play"></i>
+      </button>
+      <button id="theme-toggle" type="button" aria-label="Changer le thème" title="Changer le thème">
+        <i class="fa-solid fa-sun"></i>
+      </button>
+      <button id="lang-toggle" type="button" aria-label="Changer la langue" title="FR / EN">
+        FR / EN
+      </button>
+      <button id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <audio id="jazz-bg" src="assets/audio/salon-jazz-swing.mp3" loop preload="none"></audio>
+
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-tag" data-i18n="hero_tag">Développement • Systèmes • Automatisation</p>
+      <h1 data-i18n="hero_title">Dévy</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">
+        Je conçois des outils logiciels, des systèmes connectés et des interfaces web efficaces.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" data-i18n="hero_button">Voir mes projets</a>
+        <a href="https://github.com/devyverse" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
       </div>
-    <section class="hero">
-      <h2 data-i18n="hero_title">Concepteur App</h2>
-      <p data-i18n="hero_subtitle">Je transforme des idées en expériences digitales.</p>
-      <a href="#about" class="btn" data-i18n="hero_button">En savoir plus</a>
-    </section>
+    </div>
   </header>
-  
-<main>
-  <section id="about" class="about">
-    <h2 data-i18n="about_title" class="title-section">À propos de moi</h2>
-    <p data-i18n="about_text">Passionné par le web, je crée des interfaces modernes et interactives.</p>
-    <div class="skills">
-      <div><span>HTML</span><div class="bar html"></div></div>
-      <div><span>CSS</span><div class="bar css"></div></div>
-      <div><span>JavaScript</span><div class="bar js"></div></div>
-    </div>
-    <div class="badge-base LI-profile-badge" data-locale="fr_FR" data-size="large" data-theme="dark" data-type="HORIZONTAL" data-vanity="devyreale-dev" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://re.linkedin.com/in/devyreale-dev?trk=profile-badge">Dévy R.</a></div>
-  <!--<div class="badge-base LI-profile-badge" data-locale="fr_FR" data-size="large" data-theme="light" data-type="HORIZONTAL" data-vanity="devyreale-dev" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://re.linkedin.com/in/devyreale-dev?trk=profile-badge">Dévy R.</a></div>-->        
-  </section>
 
-  <section id="projects" class="projects">
-    <h2 data-i18n="projects_title"class="title-section">Mes projets</h2>
-    <div class="project-grid">
-      <div class="card">
-        <h3 data-i18n="project1_title">Portfolio Design</h3>
-        <p data-i18n="project1_desc">Un site élégant avec animations CSS.</p>
-      </div>
-      <div class="card">
-        <h3 data-i18n="project2_title">Application météo</h3>
-        <p data-i18n="project2_desc">Application JavaScript connectée à une API météo.</p>
-      </div>
-    </div>
-  </section>
+  <main>
+    <section id="about" class="section">
+      <h2 class="section-title" data-i18n="about_title">À propos</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-i18n="about_text">
+            Issu d'un parcours en systèmes numériques et cybersécurité, je développe des applications locales, des scripts d'automatisation et des interfaces web légères et maintenables.
+          </p>
+          <div class="social-links">
+            <a href="https://github.com/devyverse" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/devyreale-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+          </div>
+        </div>
 
-  <section id="contact" class="contact">
-    <h2 data-i18n="contact_title"class="title-section">Contact</h2>
-    <form>
-      <input type="text" placeholder="Name" required />
-      <input type="email" placeholder="Email" required />
-      <textarea placeholder="Message" required></textarea>
-      <button type="submit" data-i18n="contact_button">Envoyer</button>
-    </form>
-  </section>
-</main>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-header"><span>C / C++ & Systèmes Linux</span><span>80%</span></div>
+            <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span>Python & Automatisation</span><span>85%</span></div>
+            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span>HTML / CSS / JavaScript</span><span>85%</span></div>
+            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title" data-i18n="projects_title">Projets sélectionnés</h2>
+      <div class="project-grid">
+        <article class="card">
+          <div class="card-header">
+            <i class="fa-solid fa-terminal card-icon"></i>
+            <a href="https://github.com/devyverse" target="_blank" rel="noopener noreferrer" aria-label="Code source">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+          <h3 data-i18n="project1_title">Auto Template Website</h3>
+          <p data-i18n="project1_desc">Générateur en ligne de commande pour initialiser rapidement une structure de projet web.</p>
+          <ul class="tech-tags">
+            <li>C</li>
+            <li>CMake</li>
+            <li>Shell</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <i class="fa-solid fa-microchip card-icon"></i>
+            <a href="https://github.com/devyverse" target="_blank" rel="noopener noreferrer" aria-label="Code source">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+          <h3 data-i18n="project2_title">Ruche Connectée</h3>
+          <p data-i18n="project2_desc">Système IoT de télémétrie longue portée avec tableau de bord web et base de données.</p>
+          <ul class="tech-tags">
+            <li>ESP32 / C++</li>
+            <li>LoRa</li>
+            <li>PHP / SQL</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <i class="fa-solid fa-laptop-code card-icon"></i>
+            <a href="https://github.com/devyverse" target="_blank" rel="noopener noreferrer" aria-label="Code source">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+          <h3 data-i18n="project3_title">CROCKTECH Landing Page</h3>
+          <p data-i18n="project3_desc">Page vitrine responsive avec interactions JavaScript natives sans dépendance lourde.</p>
+          <ul class="tech-tags">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript ES6</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title" data-i18n="contact_title">Contact</h2>
+      <form id="contact-form" class="contact-form">
+        <div class="form-group">
+          <label for="name" data-i18n="form_name">Nom</label>
+          <input type="text" id="name" name="name" placeholder="Votre nom" required />
+        </div>
+        <div class="form-group">
+          <label for="email" data-i18n="form_email">Email</label>
+          <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message" data-i18n="form_message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" data-i18n="contact_button">Envoyer le message</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
   <footer>
-    <p data-i18n="footer">&copy; Tous droits réservés | DevyVerse | 2025 </p>
+    <p data-i18n="footer">&copy; 2026 DevyVerse — Tous droits réservés.</p>
   </footer>
 
-
   <noscript>
-    <p data-i18n="noscript">Votre navigateur ne prend pas en charge ou a désactivé JavaScript.</p>
+    <p class="noscript-banner">JavaScript est désactivé sur votre navigateur. Certaines animations ne s'afficheront pas.</p>
   </noscript>
 
-<!--  <script src="js/smoke.js" defer></script> -->
-  <script src="js/galaxy.js" defer></script>
- <!-- <script src="js/audio.js" defer></script>-->
-  <script src="js/i18n.js" defer></script>
-  <script src="main.js" defer></script>
-  <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+  <script src="src/js/galaxy.js" defer></script>
+  <script src="src/js/i18n.js" defer></script>
+  <script src="src/avatar/avatar.js" defer></script>
+  <script src="src/main.js" defer></script>
 </body>
 </html>
